@@ -1,0 +1,7 @@
+C:\Users\BOBA\source\repos\WindowsConsole\bin\Debug\WindowsConsole.exe.config
+C:\Users\BOBA\source\repos\WindowsConsole\bin\Debug\WindowsConsole.exe
+C:\Users\BOBA\source\repos\WindowsConsole\bin\Debug\WindowsConsole.pdb
+C:\Users\BOBA\source\repos\WindowsConsole\obj\Debug\WindowsConsole.csproj.AssemblyReference.cache
+C:\Users\BOBA\source\repos\WindowsConsole\obj\Debug\WindowsConsole.csproj.CoreCompileInputs.cache
+C:\Users\BOBA\source\repos\WindowsConsole\obj\Debug\WindowsConsole.exe
+C:\Users\BOBA\source\repos\WindowsConsole\obj\Debug\WindowsConsole.pdb
